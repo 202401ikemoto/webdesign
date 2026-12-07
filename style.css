@@ -12,3 +12,24 @@ h1,h2,h3,h4,p,ul,li,{
   padding:0;
 }
 /* ヘッダー CSS */
+  header{
+width:980px;
+color:brown;
+background-color:bisque;
+overeflow:hidden;
+}
+#logo{
+bisplay:block;
+margin-left:10px;
+margin-left;
+}
+#head_meg{
+margin-top:20px;
+margin-left:70px;
+float:left;
+}
+h1{
+front-size:28px;
+color:crimson;
+}
+
