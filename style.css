@@ -15,10 +15,10 @@ h1,h2,h3,h4,p,ul,li,{
   header{
 color:brown;
 background-color:bisque;
-overeflow:hidden;
+overflow:hidden;
 }
 #logo{
-bisplay:block;
+display:block;
 margin-left:10px;
 margin-left;
 }
@@ -28,7 +28,7 @@ margin-left:70px;
 float:left;
 }
 h1{
-front-size:28px;
+font-size:28px;
 color:crimson;
 }
 /* ナビゲーション CSS */
@@ -74,7 +74,7 @@ h2{
   background-image:url(images/silver-h2.png);
 }
 h3{
-  wisth:220px;
+  width:220px;
   height:70px;
   margin-top:20px;
   margin-bottom:20px;
@@ -120,7 +120,7 @@ h4{
 .sweets{
   width:280px;
   padding:10px;
-  margin-rigth:20px;
+  margin-right:20px;
   border-radius:10px;
   background-color:burlywood;
   float:left;
